@@ -3,7 +3,7 @@
 In this task, you need to print a right-angled triangle of height 3 (lines) and base 5 (stars). <br />
 
 The Pattern as below:<br /> \*<br />
-**\*<br /> \*\*\***<br />
+\***<br /> \*****<br />
 
 Input Format:<br />
 No input.
